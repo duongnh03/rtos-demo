@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Cortex Debug (QEMU)",
+            "cwd": "${workspaceFolder}",
+            "executable": "./demo.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "qemu",
+            "machine": "lm3s6965evb", 
+            "cpu": "cortex-m3",
+            "runToEntryPoint": "main",
+            "showDevDebugOutput": "raw",
+            "svdFile": "", 
+            "qemuPath": "qemu-system-arm", 
+            "qemuArgs": [
+                "-nographic"
+            ],
+            "preLaunchTask": "build" 
+        }
+    ]
+}
